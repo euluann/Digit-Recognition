@@ -19,13 +19,13 @@ make
 ```
 
 ## Executable Usage
-### `Main`:
+### `main`:
 For neural network testing and training data generation.
-### `Train`:
+### `train`:
 For neural network training using backward.
-### `Data Augmentation`:
+### `data_augmentation`:
 For duplicate training data applying translation.
-### `Saves Verify`:
+### `saves_verify`:
 For training data analysis.
 
 ## Building
