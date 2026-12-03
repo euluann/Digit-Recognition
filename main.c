@@ -61,6 +61,12 @@ void program_cleanup(struct Program *program, int exit_status);
 
 // Funcao que eh chamada ao iniciar o programa
 int main(){
+	printf("Copyright (c) 2026 Luan Pestana\n");
+	printf("https://github.com/euluann\n");
+	printf("Using neuronlib %s\n\n", neuron_version());
+	fflush(stdout);
+
+	
 	srand(time(NULL));
 
 	int noise_range = 5;

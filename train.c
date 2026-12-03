@@ -18,6 +18,11 @@
 
 // Funcao principal
 int main(){
+	printf("Copyright (c) 2026 Luan Pestana\n");
+	printf("https://github.com/euluann\n");
+	printf("Using neuronlib %s\n\n", neuron_version());
+	fflush(stdout);
+
 	srand(time(NULL));
 
 	int max_epochs = 1; // Quantidade de repeticoes do treinamento

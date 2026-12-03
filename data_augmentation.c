@@ -16,6 +16,11 @@
 
 // Funcao principal
 int main(){
+	printf("Copyright (c) 2026 Luan Pestana\n");
+	printf("https://github.com/euluann\n");
+	fflush(stdout);
+
+	
 	srand(time(NULL));
 
 	int translation_range = 4; // Quantos pixels a imagens pode variar para cada lado
