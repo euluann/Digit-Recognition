@@ -1,1 +1,35 @@
-# Digit-Recognition
+# Digit Recognition
+A lightweight neural network for digit recognition written in C and trained with backward, using my own neural network library.
+
+## Features
+- Digit recognition tester
+- Easy and straightforward training
+- Configurable network architecture
+- Configurable training
+- Data augmentation
+- Training data generator
+- Training data analyzer
+- 17200 Training data
+- Written in pure C
+- Easy and straightforward build
+
+## Build
+```bash
+make
+```
+
+## Executable Usage
+### `Main`:
+For neural network testing and training data generation.
+### `Train`:
+For neural network training using backward.
+### `Data Augmentation`:
+For duplicate training data applying translation.
+### `Saves Verify`:
+For training data analysis.
+
+## Building
+Requires GCC or another compatible C compiler
+
+## License
+MIT License
