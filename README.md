@@ -22,7 +22,7 @@ make
 ### `main`:
 For neural network testing and training data generation.
 ### `train`:
-For neural network training using backward.
+For neural network training using backward (before training, extract training_data.zip into data/training_data/).
 ### `data_augmentation`:
 For duplicate training data applying translation.
 ### `saves_verify`:
