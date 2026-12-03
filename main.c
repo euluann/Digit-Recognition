@@ -23,7 +23,7 @@
 #define WINDOW_RESIZABLE true // Se true a janela ira se encaixar no tiling do window manager, se false sera uma janela flutuante
 
 #define dir_limit 1024 // Limite de caracteres nos caminhos dos arquivos
-#define FONT_PATH "data/fonts/coolveticarg.ttf"
+#define FONT_PATH "data/fonts/InterVariable.ttf"
 #define FONT_SIZE_SMALL 14
 #define FONT_SIZE_MEDIUM 20
 #define FONT_SIZE_LARGE 40
