@@ -1,5 +1,5 @@
 # Digit Recognition
-A lightweight neural network for digit recognition written in C and trained with backward, using my own neural network library.
+A lightweight local neural network for digit recognition written in C and trained with backward, using my own neural network library.
 
 ## Features
 - Digit recognition tester
