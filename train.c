@@ -138,6 +138,11 @@ int main(){
 		printf("Digit %d with %d saves\n", digit, digits_saves_quantity[digit]);
 	}
 
+	if (total_digits_saves == 0){
+		printf("<No save found>\n");
+		exit(0);
+	}
+
 	printf("<Training Started>\n");
 
 	// Loss no comeco do treinamento
