@@ -31,5 +31,8 @@ For training data analysis.
 ## Building
 Requires GCC or another compatible C compiler
 
+## Neuronlib
+See the [Neuronlib Repository](https://github.com/euluann/neuronlib/), library used in this project
+
 ## License
 MIT License
